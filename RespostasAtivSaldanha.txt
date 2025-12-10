@@ -1,0 +1,18 @@
+1.
+DDL é usado para criar e organizar as tabelas.
+DML é usado para inserir Dados, Atualizar ou Remover.
+DDL monta o esqueleto, DML dá vida a ele com dados reais.
+
+2. 
+Para garantir que uma tabela só pode se relacionar com dados 
+válidos de outra tabela.
+Sem chaves estrangeiras, caso o aluno mudar de endereço, teríamos que
+correr atrás de todas as fichas de empréstimo para corrigir manualmente.
+
+3.
+Um sistema real teria funcionalidades extras
+Sistemas como:
+Backup e Seguranças
+Integrações
+Relatórios e Estatísticas
+Usuarios (No caso dessa questao, Ja tem as tabelas com Usuarios).
